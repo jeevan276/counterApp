@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+#count-num {
+  font-size: 48px;
+}
+#I-btn,
+#R-btn,
+#D-btn {
+  height: 48px;
+  width: 168px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+}
+#I-btn {
+  background: green;
+}
+#R-btn {
+  background: rgb(0, 109, 152);
+}
+#D-btn {
+  background: red;
+}
